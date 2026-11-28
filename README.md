@@ -12,6 +12,26 @@ This project implements Conway's Game of Life with two distinctive visual modes 
 
 **📚 For Educators**: See [EDUCATIONAL.md](EDUCATIONAL.md) for classroom activities, code quality learning points, extensibility exercises, and mathematical exploration topics.
 
+## 🖼️ Screenshots
+
+### Random Pattern (Start)
+![Random Pattern - Start](README_files/Images/JPGs/RandomPattern-Starting.jpg)
+*Random Pattern - Starting Configuration*
+
+### Random Pattern (Evolved)
+![Random Pattern - Evolved to Stasis](README_files/Images/JPGs/RandomPattern-EvolvedToStasisAtTick2402.jpg)
+*Random Pattern - Evolved to Stasis at Tick = 2402*
+
+### Preset Tiling Patterns
+
+#### Concentric Rectangles (Start)
+![Preset Tiling Pattern - Start](README_files/Images/JPGs/StartingPattern-ConcentricRectangles.jpg)
+*Preset Tiling Pattern - Concentric Rectangles*
+
+#### Double Diagonals (Start)
+![Preset Tiling Pattern - Start](README_files/Images/JPGs/StartingPattern-DoubleDiagonals.jpg)
+*Preset Tiling Pattern - Double Diagonals*
+
 ## ✨ Features
 
 ### Visual Innovation - Dual Color Modes
