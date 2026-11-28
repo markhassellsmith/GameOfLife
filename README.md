@@ -32,6 +32,10 @@ This project implements Conway's Game of Life with two distinctive visual modes 
 ![Preset Tiling Pattern - Start](README_files/Images/JPGs/StartingPattern-DoubleDiagonals.jpg)
 *Preset Tiling Pattern - Double Diagonals*
 
+#### Custom Pattern - Tiled Pulsar (Start)
+![Custom Tiling Pattern - Tiled Pulsar](README_files/Images/JPGs/CustomPattern-TiledPulsar.jpg)
+*Custom Tiling Pattern - Tiled Pulsar*
+
 ## ✨ Features
 
 ### Visual Innovation - Dual Color Modes
